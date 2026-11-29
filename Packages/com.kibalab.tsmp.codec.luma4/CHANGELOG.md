@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1-beta.1
+
+- Refresh the bundled Udon program and descriptor for the codec capability fields in TSMP Core 1.2.0-beta.1.
+- Verify manual and automatic Luma4 transmission in Unity ClientSim, including empty bound byte arrays.
+
 ## 1.1.0
 
 - Use bounded shader loops for luminance sampling and calibration instead of expanding nested loops at compile time.
